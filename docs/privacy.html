@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — VetterGrid</title>
+<meta name="description" content="VetterGrid privacy policy: the offline app collects and transmits nothing; the storefront and Polar process only payment data. No tracking, no analytics, no accounts.">
+<style>
+:root{--ink:#0F2A43;--slate:#3B4B5C;--muted:#556579;--paper:#F7F9FC;--line:#D5DFEA;--teal:#0E7C7B;--teal-dark:#0B5F5E}
+*{box-sizing:border-box}body{margin:0;font-family:"Segoe UI",Arial,sans-serif;background:var(--paper);color:var(--ink);line-height:1.6;font-size:16px}
+header{background:var(--ink);color:#fff;padding:16px 22px}header a{color:#9FE7E4;text-decoration:none}header h1{margin:0;font-size:20px}
+main{max-width:840px;margin:0 auto;padding:28px 20px 60px}
+h2{font-size:19px;margin-top:30px;color:var(--teal-dark)}
+p,li{color:var(--slate)}
+.honest{background:#fff;border:1px solid var(--line);border-left:4px solid var(--teal);border-radius:0 8px 8px 0;padding:12px 16px;font-size:14.5px;margin:18px 0}
+footer{border-top:1px solid var(--line);background:#fff;padding:18px 20px;font-size:13px;color:var(--muted);text-align:center}
+footer a{color:var(--teal-dark)}
+</style>
+</head>
+<body>
+<header><h1><a href="index.html">VetterGrid</a> — Privacy Policy</h1></header>
+<main>
+<p><strong>Last updated:</strong> 2026-12-21</p>
+
+<h2>The short version</h2>
+<p><strong>The Software collects nothing and transmits nothing.</strong> It has no network requests,
+no analytics, no cookies, no accounts, no telemetry. Your questionnaire data stays on your machine.
+The storefront itself is static HTML; the only data processing happens at checkout, operated by
+Polar as merchant of record.</p>
+
+<h2>1. The offline Software (VetterGrid_Desk.html / VetterGrid_Free.html)</h2>
+<ul>
+  <li><strong>Network:</strong> zero requests after you have the file. Verified in development by
+  loading every tab with the browser Network panel open; the product ships no URLs that fetch
+  anything (no CDN fonts, no analytics scripts, no update checks).</li>
+  <li><strong>Local storage:</strong> your project autosaves to the browser’s localStorage on your
+  machine, so a refresh does not lose work. Clearing browser data clears it. Settings → “Download
+  project JSON” exports a backup; that file contains your project data and a SHA-256 hash, and
+  deliberately does <strong>not</strong> embed copies of buyer files.</li>
+  <li><strong>Files you import:</strong> read entirely in memory on your device. Never uploaded —
+  there is no uploader in the code.</li>
+  <li><strong>What we can see:</strong> nothing. There is no server to send it to.</li>
+</ul>
+
+<h2>2. This storefront (static website)</h2>
+<ul>
+  <li>No analytics, no tracking pixels, no cookies set by our pages.</li>
+  <li>Images and text load from the same directory — no third-party CDNs.</li>
+  <li>If hosted on a public host (e.g. GitHub Pages), that host’s standard server logs may record
+  IP address and user agent for security/abuse purposes, governed by the host’s own policy.</li>
+</ul>
+
+<h2>3. Checkout and payments (Polar)</h2>
+<p>When you buy Solo or Team, the checkout is operated by <strong>Polar</strong> (merchant of
+record). Polar processes your email, name, and payment details (via their payment providers,
+including Stripe) to complete the sale and deliver the download. We receive your order reference
+and the email needed to support your purchase — nothing else. Polar’s own privacy policy governs
+their processing; we cannot see or store your card details because they never touch our pages.</p>
+
+<h2>4. Support contact</h2>
+<p>If you email support, we see what you send. Please do not send buyer questionnaire contents or
+customer personal data — reproduce problems on the fictional demo files instead (this is why every
+bug-report path in the manual asks for the project JSON, which contains no buyer file bytes).</p>
+
+<h2>5. What we never do</h2>
+<ul>
+  <li>No sale of data (we have none to sell).</li>
+  <li>No training of AI models on your data (we run no AI at all).</li>
+  <li>No advertising trackers.</li>
+  <li>No “account” to delete — there are no user accounts.</li>
+</ul>
+
+<h2>6. Your rights</h2>
+<p>Because the Software holds your data only on your device, full control is already yours: delete
+the files, clear browser storage, done. For purchase records held by Polar, contact Polar support
+or the support email in the footer (we will help route GDPR/CCPA-style requests to Polar where
+relevant).</p>
+
+<h2>7. Changes</h2>
+<p>If this policy ever changes (for example, if the storefront later adds a contact form), the
+“Last updated” date changes and the new behaviour will be described here before it ships.</p>
+
+<div class="honest"><strong>Status:</strong> Prepared for publication — not yet live. Honest note:
+this policy is easy to keep because the product architecture (single offline file, no backend)
+makes “we collect nothing” a factual statement about code, not a marketing promise.</div>
+</main>
+<footer><a href="index.html">Home</a> · <a href="terms.html">Terms</a> · Privacy · <a href="refund.html">Refund</a></footer>
+</body>
+</html>

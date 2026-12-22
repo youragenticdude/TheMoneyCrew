@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VetterGrid — Security Questionnaire Pre-Flight Desk (offline, $0 / $59 / $129)</title>
+<meta name="description" content="VetterGrid runs 10 deterministic pre-flight checks on your security questionnaire answers entirely offline on your laptop, then writes approved answers back into the buyer's own .xlsx with styles intact. Free sample $0, Solo $59 one-time, Team $129 one-time.">
+<style>
+:root{--ink:#0F2A43;--slate:#3B4B5C;--muted:#556579;--paper:#F7F9FC;--line:#D5DFEA;--teal:#0E7C7B;--teal-dark:#0B5F5E;--teal-soft:#DDF4F2;--amber-ink:#92400E;--amber-soft:#FEF3C7;--red:#B42318;--green:#067647;--green-soft:#DCFCE7}
+*{box-sizing:border-box}body{margin:0;font-family:"Segoe UI",Arial,sans-serif;background:var(--paper);color:var(--ink);line-height:1.55;font-size:16px}
+header{background:var(--ink);color:#fff;padding:18px 22px}header h1{margin:0;font-size:24px}header p{margin:6px 0 0;opacity:.9;font-size:15px}
+main{max-width:1040px;margin:0 auto;padding:26px 20px 70px}
+h2{font-size:22px;margin:38px 0 12px;color:var(--ink)}h3{font-size:17px;margin:22px 0 8px;color:var(--teal-dark)}
+.hero{display:grid;grid-template-columns:1.2fr 1fr;gap:26px;align-items:center}@media(max-width:840px){.hero{grid-template-columns:1fr}}
+.hero img{width:100%;border-radius:12px;border:1px solid var(--line)}
+.badges{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}.badge{background:var(--teal-soft);color:var(--teal-dark);border:1px solid #A9DED9;border-radius:999px;padding:4px 12px;font-size:13px;font-weight:600}
+.tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:18px 0}@media(max-width:840px){.tiers{grid-template-columns:1fr}}
+.tier{background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px;display:flex;flex-direction:column}
+.tier.featured{border:2px solid var(--teal);box-shadow:0 4px 18px rgba(14,124,123,.12)}
+.tier .price{font-size:32px;font-weight:800;color:var(--ink);margin:6px 0}.tier .price small{font-size:14px;font-weight:500;color:var(--muted)}
+.tier .name{font-size:15px;font-weight:700;color:var(--teal-dark);text-transform:uppercase;letter-spacing:.05em}
+.tier ul{padding-left:18px;margin:10px 0 16px;font-size:14.5px;color:var(--slate);flex:1}
+.btn{display:inline-block;background:var(--teal);color:#fff;border:none;border-radius:8px;padding:12px 20px;font-size:15px;font-weight:700;cursor:pointer;text-decoration:none;text-align:center}
+.btn:hover{background:var(--teal-dark)}.btn.secondary{background:#fff;color:var(--slate);border:2px solid var(--line)}
+.btn:disabled,.btn.placeholder{opacity:.65;cursor:not-allowed}
+.note{background:var(--amber-soft);color:var(--amber-ink);border:1px solid #F5C86B;border-radius:8px;padding:12px 16px;font-size:14px;margin:16px 0}
+.honest{background:#fff;border:1px solid var(--line);border-left:4px solid var(--teal);border-radius:0 8px 8px 0;padding:14px 18px;font-size:14.5px;color:var(--slate);margin:18px 0}
+table{width:100%;border-collapse:collapse;background:#fff;font-size:14.5px;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+th{background:var(--ink);color:#fff;text-align:left;padding:10px 12px;font-size:13.5px}td{border-top:1px solid var(--line);padding:10px 12px;vertical-align:top}
+.faq dt{font-weight:700;margin-top:14px}.faq dd{margin:4px 0 0;color:var(--slate)}
+.imgcap{font-size:12.5px;color:var(--muted);text-align:center;margin-top:6px}
+footer{border-top:1px solid var(--line);background:#fff;padding:22px 20px;font-size:13.5px;color:var(--muted)}
+footer a{color:var(--teal-dark)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:20px}@media(max-width:840px){.grid2{grid-template-columns:1fr}}
+img.flow{width:100%;border-radius:12px;border:1px solid var(--line)}
+</style>
+</head>
+<body>
+<header>
+  <h1>VetterGrid — Security Questionnaire Pre-Flight Desk</h1>
+  <p>100% offline on your laptop. No uploads. No AI. No account. Your questionnaire never leaves your machine.</p>
+</header>
+<main>
+
+<!-- ==================================================================== -->
+<!-- POLAR CHECKOUT CONFIG — ONE BLOCK. Edit the three URLs below after    -->
+<!-- creating products in Polar (Dashboard → Products → copy checkout or  -->
+<!-- product link). Replace every #replace-with-polar-checkout-url with   -->
+<!-- your real https://polar.sh/... link. The Free download does NOT need -->
+<!-- Polar: it links straight to the bundled zip.                         -->
+<!-- ==================================================================== -->
+<script>
+window.VG_STOREFRONT_CONFIG = {
+  // ONE clearly marked config block (also mirrored in checkout_config.js)
+  soloCheckoutUrl:  "#replace-with-polar-checkout-url", // Polar product: Solo  $59 one-time
+  teamCheckoutUrl:  "#replace-with-polar-checkout-url", // Polar product: Team  $129 one-time
+  freeDownloadUrl:  "VetterGrid_Sample.zip",            // direct relative link — no checkout
+  supportEmail:     "#replace-with-support-email"       // verified support email (Polar requires it)
+};
+</script>
+<!-- ==================================================================== -->
+<!-- END POLAR CHECKOUT CONFIG                                             -->
+<!-- ==================================================================== -->
+
+<div class="hero">
+  <div>
+    <h2>Vet every answer before the buyer sees it — on your own computer</h2>
+    <div class="badges">
+      <span class="badge">10 deterministic checks</span>
+      <span class="badge">Reviewer sign-off gate</span>
+      <span class="badge">Cell-preserving .xlsx write-back</span>
+      <span class="badge">Works from a single HTML file</span>
+      <span class="badge">Zero network requests</span>
+    </div>
+    <p>Security questionnaires fail on <em>consistency</em>: a “Yes” here, a “No” there, a 30-day
+    retention claim next to a 90-day one, an expired SOC&nbsp;2 reference, a leftover
+    <code>[CUSTOMIZE…]</code> token, an old client’s name you must never mention. VetterGrid imports
+    the buyer’s <code>.xlsx</code>, runs ten transparent checks against <strong>your own</strong>
+    approved answer bank and evidence index, puts a <strong>human reviewer’s name</strong> on every
+    approved row, and writes clean answers back into the buyer’s file — layout and styles intact.</p>
+    <p><strong>Not</strong> AI prose generation. <strong>Not</strong> a browser extension or portal
+    autofill. <strong>Not</strong> a compliance guarantee or e-signature. Just a pre-flight desk.</p>
+  </div>
+  <div>
+    <img src="assets/01_hero_card_1280x800.png" alt="VetterGrid hero: offline pre-flight checks, reviewer gate, clean .xlsx write-back" width="1280" height="800">
+    <div class="imgcap">Product illustration — fictional demo data</div>
+  </div>
+</div>
+
+<h2>How it works</h2>
+<div class="grid2">
+  <div>
+    <img class="flow" src="assets/02_workflow_diagram_1280x800.png" alt="Three steps: open locally, vet and review, write back clean" width="1280" height="800">
+    <div class="imgcap">Three steps, zero servers</div>
+  </div>
+  <div>
+    <img class="flow" src="assets/03_interface_illustration_1280x800.png" alt="Illustrated interface: clean export writes only Approved, zero-flag rows" width="1280" height="800">
+    <div class="imgcap">Illustrated interface (vector illustration, not a screenshot)</div>
+    <p class="note" style="margin-top:12px">The HOLD banner is the point of the product: a Clean
+    export writes <strong>only</strong> rows that are Approved with zero flags. If the banner is up,
+    you are not done — and the file will not pretend you are.</p>
+  </div>
+</div>
+
+<h2>The ten checks (same on every tier)</h2>
+<table>
+  <tr><th>Code</th><th>Severity</th><th>Catches</th></tr>
+  <tr><td>UNANSWERED</td><td>Blocker</td><td>Blank answer cells</td></tr>
+  <tr><td>UNREVIEWED</td><td>Blocker</td><td>Rows not Approved by a named reviewer</td></tr>
+  <tr><td>TEMPLATE_TOKEN</td><td>Blocker</td><td>Leftover [CUSTOMIZE / TBD / TODO / {INSERT / &lt;your …</td></tr>
+  <tr><td>STANCE_CONFLICT</td><td>Review</td><td>Yes vs No on the same topic — shown side-by-side with cell lists</td></tr>
+  <tr><td>NUMERIC_CONFLICT</td><td>Review</td><td>30 days vs 90 days (same unit, same topic)</td></tr>
+  <tr><td>EVIDENCE_EXPIRED</td><td>Blocker</td><td>Referenced evidence expired before your As-Of date</td></tr>
+  <tr><td>EVIDENCE_MISSING</td><td>Review</td><td>Unknown evidence code, or cert/report question with blank ref</td></tr>
+  <tr><td>EVIDENCE_SCOPE_LIMIT</td><td>Review</td><td>Internal-only or NDA-only evidence in customer-share mode</td></tr>
+  <tr><td>PROTECTED_NAME_LEAK</td><td>Hard block</td><td>Never-Mention names in answers — never exportable, no override</td></tr>
+  <tr><td>WATCHLIST_CLAIM</td><td>Review</td><td>“24/7”, “100%”, “SOC 2”… without active referenced evidence</td></tr>
+</table>
+
+<h2>Pricing — three honest tiers</h2>
+<div class="tiers">
+  <div class="tier">
+    <span class="name">Free Sample</span>
+    <div class="price">$0</div>
+    <ul>
+      <li>Full engine, all 10 checks</li>
+      <li>30 rows per project (clear refusal above — never silent truncation)</li>
+      <li>.xlsx write-back + CSV/TSV on ≤30 rows</li>
+      <li>Demo buyer file + 20-row demo answer bank + Quick Start PDF</li>
+      <li>No account, no card, no checkout</li>
+    </ul>
+    <a class="btn secondary" id="btn-free" href="VetterGrid_Sample.zip" download>Download Free Sample (.zip)</a>
+  </div>
+  <div class="tier featured">
+    <span class="name">Solo — most popular for individuals</span>
+    <div class="price">$59 <small>one-time</small></div>
+    <ul>
+      <li>Uncapped rows in code (browser guidance in manual)</li>
+      <li><strong>1 named user at 1 legal entity</strong></li>
+      <li>Byte-identical software to Team — only the license differs</li>
+      <li>Both 8-sheet companion workbooks (BLANK + DEMO)</li>
+      <li>30-page manual + Reviewer Sign-Off SOP (.docx)</li>
+      <li>Perpetual — no subscription, no license server</li>
+    </ul>
+    <a class="btn" id="btn-solo" href="#replace-with-polar-checkout-url">Buy Solo — $59</a>
+  </div>
+  <div class="tier">
+    <span class="name">Team</span>
+    <div class="price">$129 <small>one-time</small></div>
+    <ul>
+      <li>Everything in Solo</li>
+      <li><strong>Unlimited internal users at 1 legal entity</strong></li>
+      <li>Same binary as Solo (we do not gate features — license scope only)</li>
+      <li>Four-eyes workflow guidance in the SOP</li>
+      <li>Perpetual — no subscription, no license server</li>
+    </ul>
+    <a class="btn" id="btn-team" href="#replace-with-polar-checkout-url">Buy Team — $129</a>
+  </div>
+</div>
+
+<div class="note" id="checkout-note">
+  <strong>Checkout not connected yet.</strong> The two Buy buttons point at
+  <code>#replace-with-polar-checkout-url</code> placeholders until the store owner creates the Solo
+  and Team products in Polar and pastes the real links into the single config block at the top of
+  this page (<code>checkout_config.js</code> mirrors the same values). The Free download works right
+  now — it links straight to the bundled zip, no checkout involved. We do not fake live payment links.
+</div>
+
+<h2>Why not a cloud questionnaire platform?</h2>
+<table>
+  <tr><th></th><th>VetterGrid</th><th>Cloud questionnaire platforms</th></tr>
+  <tr><td>Where your answers live</td><td>Your laptop, always</td><td>Vendor cloud (varies by vendor’s subprocessors)</td></tr>
+  <tr><td>Pricing model</td><td>One-time $59 / $129</td><td>Subscriptions — published rates we researched range from ~$300/mo (1up.ai Starter) to $833–$1,299/mo (AutoRFP Scale/Accelerate), $89–$149/user/mo (DeepRFP); see source register for exact provenance</td></tr>
+  <tr><td>AI drafting</td><td>None — deterministic checks only</td><td>Commonly offered; some buyers forbid it for questionnaire responses</td></tr>
+  <tr><td>Reviewer accountability</td><td>Typed reviewer name per approval + SHA-256 audit log</td><td>Varies; often seat-based workflows</td></tr>
+  <tr><td>Return format</td><td>Buyer’s own .xlsx, styles intact (or CSV/TSV)</td><td>Portal copy-paste or generated exports</td></tr>
+  <tr><td>Works offline</td><td>Yes — single file, zero network requests</td><td>No</td></tr>
+</table>
+<p class="honest">Prices above are <strong>Researched</strong> point-in-time figures from our
+published source register (search snippets and vendor pages recorded 2026-12-21) — not live quotes
+and not endorsements. We do not claim those vendors endorse or compete with us officially.</p>
+
+<h2>What customers say</h2>
+<p class="honest"><strong>Nothing yet — and we will not pretend otherwise.</strong> VetterGrid has
+$0 revenue and no customers. There are no testimonials, star ratings, sales counters or “trusted by”
+logos on this site because inventing them would be a lie. When real buyers exist, their words will
+go here with their permission. $0 has been spent on advertising.</p>
+
+<h2>FAQ</h2>
+<dl class="faq">
+  <dt>Does it need internet?</dt>
+  <dd>No. After download, the app makes zero network requests — open your browser’s Network tab and watch it stay empty.</dd>
+  <dt>Is there AI in it?</dt>
+  <dd>No. Ten deterministic checks: regex, grouping, date comparisons. Nothing writes or rewrites your answers.</dd>
+  <dt>Do I need an account or license key?</dt>
+  <dd>No. Offline software has no license server — the LICENSE.txt is a legal document, not a technical lock. We will not build a kill switch.</dd>
+  <dt>What exactly is the Free 30-row limit?</dt>
+  <dd>Imports above 30 rows in one project are refused with split/upgrade instructions — never silently truncated. All ten checks and .xlsx write-back work fully within 30 rows.</dd>
+  <dt>Solo vs Team — is the software different?</dt>
+  <dd>No. The <code>VetterGrid_Desk.html</code> bytes are identical; only <code>LICENSE.txt</code> differs (1 named user vs unlimited internal users, both at 1 legal entity).</dd>
+  <dt>Can it edit buyer .docx files?</dt>
+  <dd>No. Inputs: .xlsx, .csv, TSV paste, manual rows. The bundled Reviewer_SignOff_SOP.docx is a reference policy document for your team, not something the app opens.</dd>
+  <dt>Does a clean export mean we are compliant?</dt>
+  <dd>No. It means answers are internally consistent and a named human approved them. Truth, compliance and legal sufficiency remain your responsibility.</dd>
+  <dt>Is the sign-off log an e-signature?</dt>
+  <dd>No — an accountability record only, explicitly not a qualified electronic signature.</dd>
+  <dt>Refunds?</dt>
+  <dd>See the <a href="refund.html">Refund Policy</a>. In short: contact support within 14 days of purchase with your order reference; we handle refunds through Polar’s refund flow where applicable.</dd>
+  <dt>Which browsers?</dt>
+  <dd>Any modern evergreen browser (Chrome, Edge, Firefox, Safari). Works from a <code>file://</code> URL — double-click the HTML file.</dd>
+</dl>
+
+<h2>Files you get (paid tiers)</h2>
+<table>
+  <tr><th>File</th><th>Purpose</th></tr>
+  <tr><td><code>VetterGrid_Desk.html</code></td><td>The entire offline app</td></tr>
+  <tr><td><code>VetterGrid_Workbook_BLANK.xlsx</code> / <code>_DEMO.xlsx</code></td><td>8-sheet companion kit (README, Dashboard, Buyer Intake Plan, Approved Answer Library, Evidence Index, Review &amp; Rules, Sign-off Log, Verification)</td></tr>
+  <tr><td><code>Demo_Buyer_Questionnaire_30Q.xlsx</code></td><td>Fictional 30-question buyer file with planted errors to prove every check</td></tr>
+  <tr><td><code>Answer_Library_Starter_All_60.csv</code> + evidence + never-mention CSVs</td><td>40 original [CUSTOMIZE] scaffolds + 20 fictional Approved demo answers</td></tr>
+  <tr><td><code>VetterGrid_Manual.pdf</code></td><td>30-page manual (checks, walkthroughs, edge cases, security notes)</td></tr>
+  <tr><td><code>Reviewer_SignOff_SOP.docx</code></td><td>Reference team SOP you can edit</td></tr>
+  <tr><td><code>START_HERE.txt</code>, <code>LICENSE.txt</code>, <code>THIRD_PARTY_NOTICES.txt</code>, <code>SHA256SUMS.txt</code>, <code>Changelog.txt</code></td><td>Orientation, terms, fflate MIT attribution (Copyright (c) 2023 Arjun Barrett), checksums, history</td></tr>
+</table>
+
+<h2>Try the demo flow before buying</h2>
+<ol>
+  <li>Download the <a href="VetterGrid_Sample.zip" download>Free Sample zip</a> (direct link, $0, no checkout).</li>
+  <li>Open <code>VetterGrid_Free.html</code>, import <code>Demo_Buyer_Questionnaire_30Q.xlsx</code>, load the demo evidence, set As-Of <code>2026-12-21</code>, add never-mention <code>Meridian Peak Retail</code>.</li>
+  <li>Watch all ten checks fire on planted errors — including the hard-blocked name leak that can never be exported.</li>
+  <li>If you like it and need more than 30 rows, buy Solo or Team above.</li>
+</ol>
+
+</main>
+<footer>
+  <strong>VetterGrid v1.0.0</strong> · offline pre-flight checks + reviewer gate + cell-preserving .xlsx write-back ·
+  Not AI, not a portal tool, not a compliance guarantee, not an e-signature system.<br>
+  <a href="terms.html">Terms of Service</a> · <a href="privacy.html">Privacy Policy</a> ·
+  <a href="refund.html">Refund Policy</a> ·
+  Support: <span id="support-email">#replace-with-support-email</span><br>
+  <span style="font-size:12.5px">Status: <strong>Prepared for publication — not yet live</strong>.
+  $0 revenue, $0 ad spend, no customers yet. Seller geography assumption: United Arab Emirates
+  (confirm local duties with your adviser; Stripe Managed Payments excludes UAE sellers — checkout
+  runs via Polar). All product/demo names in illustrations are fictional.</span>
+</footer>
+<script src="checkout_config.js"></script>
+</body>
+</html>
